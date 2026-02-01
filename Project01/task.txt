@@ -1,0 +1,19 @@
+REST API - JSON
+
+{For getting dummy data then MOCKAROO provides fake data}
+
+GET/users - HTML Documnet Render
+GET/api/users - List all users JSON
+
+GET/api/user/1 - Get the user with ID-1
+GET/api/user/2 - Get the user with ID-2
+
+Dynamic Path Parameters
+GET/api/users/:id
+:id -> Variable (Dynamic)
+
+POST/api/users - Create new user
+
+PATCH/api/user/(1,2..) -> Edit users with id
+
+DELETE/api/users/(1,2..) -> Delete users with id

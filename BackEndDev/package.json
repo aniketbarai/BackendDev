@@ -1,0 +1,31 @@
+{
+  "name": "backenddev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "App.js",
+  "scripts": {
+    "start": "node App.js",
+    "dev:server": "nodemon App.js",
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./views/style.css --minify",
+    "watch:css": "npx tailwindcss -i ./src/input.css -o ./views/style.css --watch",
+    "dev": "concurrently \"npm run watch:css\" \"npm run dev:server\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  }
+}

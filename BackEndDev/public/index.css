@@ -1,0 +1,18 @@
+body {
+  background-color: rgb(24, 23, 23);
+  color: aliceblue;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.box {
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  width: 290px;
+  background-color: #fff;
+  color: gray;
+  border-radius: 20px;
+}
